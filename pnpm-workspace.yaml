@@ -1,0 +1,36 @@
+packages:
+  - .
+
+# Supply-chain security (migrated from .npmrc 2026-12-07)
+minimumReleaseAge: 10080
+minimumReleaseAgeExclude:
+  - next
+  # Published with next. next is already exempt, and these binaries
+  # fail the age check on the same release.
+  - '@next/*'
+  - react
+  - react-dom
+  - '@types/react'
+  - '@types/react-dom'
+  - typescript
+  - vite
+  - vitest
+  - '@vitejs/plugin-react'
+  - eslint
+  - prettier
+  - tailwindcss
+  - '@tanstack/react-query'
+  - zod
+  - react-hook-form
+  - eslint-config-ts-prefixer
+  - '@laststance/redux-storage-middleware'
+  - '@laststance/react-next-eslint-plugin'
+verifyStoreIntegrity: true
+
+allowBuilds:
+  sharp: true
+  unrs-resolver: true
+
+overrides:
+  '@types/react': 19.3.3
+  '@types/react-dom': 19.3.0
